@@ -1,0 +1,17 @@
+{
+    "name": "equipo/tarea-logica-estructura-datos",
+    "description": "Tarea PHP logi y estructura de datos",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Equipo\\TareaLogicaEstructuraDatos\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Damaris Vasquez",
+            "email": "vmarlendamaris@gmail.com"
+        }
+    ],
+    "require": {}
+}
